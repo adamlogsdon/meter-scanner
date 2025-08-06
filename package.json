@@ -1,0 +1,24 @@
+{
+  "name": "konica-meter-scanner",
+  "version": "1.0.0",
+  "main": "scanner.js",
+  "scripts": {
+    "start": "node scanner.js"
+  },
+  "dependencies": {
+    "axios": "^1.4.0",
+    "body-parser": "^2.2.0",
+    "commander": "^11.0.0",
+    "dotenv": "^17.2.1",
+    "exceljs": "^4.3.0",
+    "express": "^5.1.0",
+    "net-snmp": "^2.10.1",
+    "nodemailer": "^7.0.5"
+  },
+  "pkg": {
+    "scripts": [
+      "scanner.js"
+    ],
+    "assets": []
+  }
+}
