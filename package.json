@@ -3,15 +3,18 @@
   "version": "1.0.0",
   "main": "web.js",
   "scripts": {
-    "start": "node web.js"
+    "start": "node web.js",
+    "build:exe": "pkg scanner.js --targets node16-win-x64 --output meter-scanner.exe"
   },
   "dependencies": {
-    "axios": "^1.4.0",
+    "axios": "^1.11.0",
     "body-parser": "^2.2.0",
     "commander": "^11.0.0",
     "dotenv": "^17.2.1",
     "exceljs": "^4.3.0",
     "express": "^5.1.0",
+    "fast-csv": "^5.0.5",
+    "multer": "^2.0.2",
     "net-snmp": "^2.10.1",
     "nodemailer": "^7.0.5"
   },
@@ -22,5 +25,8 @@
     "assets": [
       "public/**/*"
     ]
+  },
+  "devDependencies": {
+    "pkg": "^5.8.1"
   }
 }
