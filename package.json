@@ -1,9 +1,9 @@
 {
   "name": "konica-meter-scanner",
   "version": "1.0.0",
-  "main": "scanner.js",
+  "main": "web.js",
   "scripts": {
-    "start": "node scanner.js"
+    "start": "node web.js"
   },
   "dependencies": {
     "axios": "^1.4.0",
@@ -17,8 +17,10 @@
   },
   "pkg": {
     "scripts": [
-      "scanner.js"
+      "web.js"
     ],
-    "assets": []
+    "assets": [
+      "public/**/*"
+    ]
   }
 }
